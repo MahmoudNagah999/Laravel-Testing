@@ -1,0 +1,22 @@
+- Category Retrival (index)
+    - test that categories index page opened successfully
+    - test that all categories Retrivaed  successfully
+    - test that pagination work successfully
+
+- Category Creation & validation 
+    - test category create page rendered successfully
+    - test category can be created successfully
+    - test category name is required
+    - test category name must be at least 3 characters long
+    - test category name must be at most 255 characters long
+    - test category name must be unique
+    - test category description is optional
+    - test category description must be at most 1000 characters long
+
+- Category Updating & Validation 
+
+- Category Deleting
+
+- Category Validation
+
+- Category Permissions 
